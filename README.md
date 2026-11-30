@@ -1,4 +1,30 @@
-# Welcome to your Lovable project
+# Welcome to SafeSparks Guardian Reach
+
+## 📱 Mobile App Ready!
+
+This project is now configured as both a **web app** and a **native mobile app** (Android/iOS) using Capacitor.
+
+### 🚀 Quick Start
+
+#### For Web Development:
+```sh
+npm install
+npm run dev
+```
+
+#### For Mobile App:
+```sh
+npm install
+npm run build
+npx cap add android  # or ios
+npx cap open android # or ios
+```
+
+📖 **See [MOBILE_APP_SETUP_GUIDE.md](./MOBILE_APP_SETUP_GUIDE.md) for complete instructions**
+
+📋 **See [QUICK_COMMANDS.md](./QUICK_COMMANDS.md) for quick reference**
+
+---
 
 ## Project info
 
